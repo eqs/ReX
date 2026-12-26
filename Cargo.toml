@@ -20,6 +20,7 @@ env_logger = "0.7"
 serde_yaml = "0.7"
 bincode = "0.8"
 env_logger = "*"
+resvg = "0.51"
 
 [dependencies.log]
 version="0.3"
